@@ -35,3 +35,8 @@ Play Gear Nepal is a high-octane E-commerce prototype designed specifically for 
 
 
 ---
+
+## LIVE
+https://simkhadarup.github.io/playgear-nepal-proto/
+
+---
